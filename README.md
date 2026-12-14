@@ -64,7 +64,7 @@ Building scalable products with Angular, React, NestJS and TypeScript.
 #### Backend & Data
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,postgres,mongodb,redis,rabbitmq,prisma,graphql&perline=12" />
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,postgres,mongodb,redis,rabbitmq,prisma,swagger,graphql&perline=12" />
 </p>
 
 <p align="center">
