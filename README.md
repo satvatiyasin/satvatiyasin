@@ -52,6 +52,14 @@ Building scalable products with Angular, React, NestJS and TypeScript.
   <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,rxjs,html,css,sass,tailwind,bootstrap&perline=11" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=ngrx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular_Material-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" />
+</p>
+
 
 #### Backend & Data
 
@@ -70,7 +78,17 @@ Building scalable products with Angular, React, NestJS and TypeScript.
 #### DevOps & Engineering Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,gitlab,jenkins,jest&perline=12" />
+  <img src="https://skillicons.dev/icons?i=docker,aws,linux,nginx,git,github,gitlab,jenkins,jest,postman,webpack,vite&perline=12" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square" />
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" />
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black" />
+  <img src="https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white" />
 </p>
 
 ---
