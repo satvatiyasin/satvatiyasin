@@ -52,11 +52,20 @@ Building scalable products with Angular, React, NestJS and TypeScript.
   <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,rxjs,html,css,sass,tailwind,bootstrap&perline=11" />
 </p>
 
+
 #### Backend & Data
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,postgres,mongodb,redis,rabbitmq&perline=12" />
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,postgres,mongodb,redis,rabbitmq,prisma,graphql&perline=12" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+</p>
+
 
 #### DevOps & Engineering Tools
 
