@@ -1,11 +1,12 @@
+
 <h1 align="center">Hey, I'm Yasin Satvati 👋</h1>
 
 <h3 align="center">
-Senior Software Engineer · Angular Lead · Full-Stack Engineer
+Senior Software Engineer · Frontend Tech Lead · Full-Stack Engineer
 </h3>
 
 <p align="center">
-Building scalable products with Angular, NestJS and TypeScript.
+Building scalable products with Angular, React, NestJS and TypeScript.
 </p>
 
 <p align="center">
@@ -20,7 +21,6 @@ Building scalable products with Angular, NestJS and TypeScript.
   <a href="https://www.linkedin.com/in/yasin-satvati">
     <img src="https://img.shields.io/badge/LinkedIn-Yasin_Satvati-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
-
   <a href="https://medium.com/@satvatiyasin">
     <img src="https://img.shields.io/badge/Medium-Yasin_Satvati-000000?style=flat-square&logo=medium&logoColor=white" />
   </a>
@@ -30,20 +30,37 @@ Building scalable products with Angular, NestJS and TypeScript.
 
 ### 👨‍💻 About Me
 
+* 💻 Senior Software Engineer with **7+ years of experience** in fintech, cryptocurrency exchanges and enterprise SaaS
 * 🅰️ Specialized in **Angular architecture, performance and large-scale applications**
-* ⚡ Building production backend systems with **NestJS & Node.js**
-* 🏗️ Working with **multi-tenancy, CQRS and event-driven architecture**
-* 🧩 Experienced with **micro-frontends and distributed systems**
-* 👥 Led engineering teams while remaining hands-on with architecture and code
-* 🚀 Currently building a multi-tenant e-commerce SaaS platform
-* ✍️ Writing about Angular, NestJS and software architecture
+* ⚛️ Developing and maintaining production applications with **React and TypeScript**
+* ⚡ Building scalable backend systems with **NestJS & Node.js**
+* 🏗️ Working with **multi-tenancy, CQRS, DDD and event-driven architecture**
+* 🧩 Experienced with **micro-frontends, modular architecture and distributed systems**
+* 👥 Led teams of up to **10 engineers** while remaining hands-on with architecture and code
+* 🚀 Currently engineering cryptocurrency exchange platforms across Angular and React codebases
+* 🤖 Leveraging **agentic coding automation** to improve engineering workflows
+* ✍️ Writing about frontend engineering, Angular, NestJS and software architecture
 
 ---
 
 ### 🛠️ Tech Stack
 
+#### Frontend
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,nestjs,nodejs,postgres,mongodb,redis,rabbitmq,docker,git,github&perline=12" />
+  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,rxjs,html,css,sass,tailwind,bootstrap&perline=11" />
+</p>
+
+#### Backend & Data
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,postgres,mongodb,redis,rabbitmq&perline=12" />
+</p>
+
+#### DevOps & Engineering Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,gitlab,jenkins,jest&perline=12" />
 </p>
 
 ---
@@ -52,15 +69,17 @@ Building scalable products with Angular, NestJS and TypeScript.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Angular-Architecture-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-Frontend_Engineering-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/NestJS-Backend_Architecture-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/SaaS-Multi--Tenant_Architecture-181717?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Role-Frontend_Lead-3178C6?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-Production_Systems-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/SaaS-Multi--Tenant_Architecture-181717?style=flat-square" />
   <img src="https://img.shields.io/badge/Micro_Frontends-Large--Scale_UI-5C2D91?style=flat-square" />
-  <img src="https://img.shields.io/badge/Architecture-CQRS_&_Event--Driven-24292F?style=flat-square" />
-  <img src="https://img.shields.io/badge/TypeScript-Production_Systems-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Architecture-CQRS_%26_Event--Driven-24292F?style=flat-square" />
+  <img src="https://img.shields.io/badge/Design-Domain--Driven_Design-24292F?style=flat-square" />
+  <img src="https://img.shields.io/badge/Leadership-Engineering_Teams-3178C6?style=flat-square" />
 </p>
 
 ---
@@ -70,32 +89,65 @@ Building scalable products with Angular, NestJS and TypeScript.
 <p align="center">
   <img src="https://img.shields.io/badge/Bundle_Size-↓_67%25-181717?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Performance-↑_40%25-181717?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Lighthouse-90%2B-181717?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Shared_Architecture-5%2B_Products-181717?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Lighthouse_Improvement-Up_to_70%25-181717?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Lighthouse_Score-90%2B-181717?style=for-the-badge" />
 </p>
 
 <p align="center">
-Architected shared frontend foundations across <strong>5+ products</strong> and led engineering teams while remaining an active contributor.
+  <img src="https://img.shields.io/badge/Micro_Frontends-5%2B_Products-181717?style=flat-square" />
+  <img src="https://img.shields.io/badge/Reusable_Libraries-40%2B-181717?style=flat-square" />
+  <img src="https://img.shields.io/badge/Team_Leadership-10_Engineers-181717?style=flat-square" />
+</p>
+
+<p align="center">
+Architected shared frontend foundations across <strong>5+ products</strong>,
+delivered scalable full-stack systems and led engineering teams while
+remaining an active contributor.
 </p>
 
 ---
 
-#### Engineering Articles
+### 🏗️ Architecture & Engineering Practices
 
-I write practical articles about production Angular, NestJS and software architecture, with a focus on problems that appear in real-world applications.
+- **Frontend:** Angular, React, Next.js, RxJS, NgRx, Nx and Micro-Frontends
+- **Backend:** NestJS, Node.js, REST APIs and Microservices
+- **Architecture:** Multi-Tenant SaaS, CQRS, DDD and Event-Driven Systems
+- **Design Patterns:** Factory, Facade, Builder and Strategy
+- **Quality:** Performance Profiling, Unit & Integration Testing and Code Review
+- **Infrastructure:** Docker, CI/CD, PostgreSQL, Redis and RabbitMQ
+- **Engineering Automation:** AI-Assisted Development and Agentic Coding
 
-Topics include:
+---
 
-`Angular` `TypeScript` `Signals` `RxJS` `Dependency Injection` `Performance` `NestJS` `CQRS`
+### ✍️ Engineering Articles
+
+I write practical articles about frontend engineering, backend development
+and software architecture, focusing on challenges that appear in
+real-world production systems.
+
+**Topics include:**
+
+`Angular` `TypeScript` `Signals` `RxJS` `Dependency Injection`
+`Performance` `NestJS` `CQRS` `Design Patterns` `Software Architecture`
+
+<p align="center">
+  <a href="https://medium.com/@satvatiyasin">
+    <img src="https://img.shields.io/badge/Read_My_Articles-Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ### 🤝 Let's Connect
 
-Open to opportunities involving **Angular, Frontend Leadership, Full-Stack Engineering and SaaS Architecture**.
+Open to remote opportunities involving **Angular, React, Frontend Architecture,
+Technical Leadership, Full-Stack Engineering and SaaS Architecture**.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yasin-satvati">
     <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:satvatiyasin@gmail.com">
+    <img src="https://img.shields.io/badge/Contact_Me-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
