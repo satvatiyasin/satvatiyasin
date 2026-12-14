@@ -6,7 +6,7 @@ Senior Software Engineer · Frontend Tech Lead · Full-Stack Engineer
 </h3>
 
 <p align="center">
-Building scalable products with Angular, React, NestJS and TypeScript.
+Engineering scalable, high-performance applications with Angular, React, NestJS and TypeScript.
 </p>
 
 <p align="center">
@@ -30,57 +30,82 @@ Building scalable products with Angular, React, NestJS and TypeScript.
 
 ### 👨‍💻 About Me
 
-* 💻 Senior Software Engineer with **7+ years of experience** in fintech, cryptocurrency exchanges and enterprise SaaS
-* 🅰️ Specialized in **Angular architecture, performance and large-scale applications**
-* ⚛️ Developing and maintaining production applications with **React and TypeScript**
-* ⚡ Building scalable backend systems with **NestJS & Node.js**
-* 🏗️ Working with **multi-tenancy, CQRS, DDD and event-driven architecture**
-* 🧩 Experienced with **micro-frontends, modular architecture and distributed systems**
-* 👥 Led teams of up to **10 engineers** while remaining hands-on with architecture and code
-* 🚀 Currently engineering cryptocurrency exchange platforms across Angular and React codebases
-* 🤖 Leveraging **agentic coding automation** to improve engineering workflows
-* ✍️ Writing about frontend engineering, Angular, NestJS and software architecture
+I'm a Senior Software Engineer with **7+ years of experience** building production systems across fintech, cryptocurrency exchanges and enterprise SaaS.
+
+- Specialized in **Angular architecture, React, TypeScript and large-scale frontend engineering**
+- Designing and developing backend services with **NestJS and Node.js**
+- Experienced in **multi-tenant SaaS, microservices, CQRS and event-driven systems**
+- Building maintainable frontend architectures with micro-frontends, monorepos and reusable libraries
+- Led engineering teams of up to **10 developers** while remaining hands-on with architecture and implementation
+- Currently developing cryptocurrency exchange platforms across Angular and React codebases
+- Integrating AI-assisted development and agentic coding into engineering workflows
+- Pursuing an **M.Sc. in Cybersecurity**
+- Writing about software architecture, design patterns and performance engineering
 
 ---
 
 ### 🛠️ Tech Stack
 
-#### Frontend
+#### Frontend Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,rxjs,html,css,sass,tailwind,bootstrap&perline=11" />
 </p>
 
-#### Backend & Data
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,postgres,mongodb,redis,rabbitmq&perline=12" />
+  <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=ngrx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white" />
 </p>
 
-#### DevOps & Engineering Tools
+#### Backend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,gitlab,jenkins,jest&perline=12" />
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,ts,postgres,mongodb,redis,rabbitmq,prisma,graphql&perline=10" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+</p>
+
+#### Cloud & DevOps
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,gitlab,jenkins&perline=10" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square" />
+  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white" />
+</p>
+
+#### Testing & Engineering Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=jest,vscode&perline=10" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Lighthouse-F44B21?style=flat-square&logo=lighthouse&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chrome_DevTools-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
 </p>
 
 ---
 
 ### 🎯 Core Expertise
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Angular-Architecture-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-Frontend_Engineering-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/NestJS-Backend_Architecture-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-Production_Systems-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SaaS-Multi--Tenant_Architecture-181717?style=flat-square" />
-  <img src="https://img.shields.io/badge/Micro_Frontends-Large--Scale_UI-5C2D91?style=flat-square" />
-  <img src="https://img.shields.io/badge/Architecture-CQRS_%26_Event--Driven-24292F?style=flat-square" />
-  <img src="https://img.shields.io/badge/Design-Domain--Driven_Design-24292F?style=flat-square" />
-  <img src="https://img.shields.io/badge/Leadership-Engineering_Teams-3178C6?style=flat-square" />
-</p>
+| Domain | Expertise |
+| :--- | :--- |
+| **Frontend Engineering** | Angular, React, TypeScript, reactive programming, state management, micro-frontends and modular architecture |
+| **Backend Engineering** | NestJS, Node.js, REST APIs, microservices, asynchronous processing and message-driven systems |
+| **Software Architecture** | Multi-tenant SaaS, Domain-Driven Design, CQRS and event-driven architecture |
+| **Data & Infrastructure** | PostgreSQL, MongoDB, Redis, RabbitMQ, containerization and CI/CD pipelines |
+| **Performance Engineering** | Bundle optimization, rendering performance, lazy loading and performance profiling |
+| **Engineering Leadership** | Technical direction, architectural decisions, code reviews, mentoring and team leadership |
 
 ---
 
@@ -94,41 +119,63 @@ Building scalable products with Angular, React, NestJS and TypeScript.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Micro_Frontends-5%2B_Products-181717?style=flat-square" />
-  <img src="https://img.shields.io/badge/Reusable_Libraries-40%2B-181717?style=flat-square" />
+  <img src="https://img.shields.io/badge/Micro_Frontends-5_Products-181717?style=flat-square" />
+  <img src="https://img.shields.io/badge/Reusable_Libraries-40-181717?style=flat-square" />
   <img src="https://img.shields.io/badge/Team_Leadership-10_Engineers-181717?style=flat-square" />
 </p>
 
-<p align="center">
-Architected shared frontend foundations across <strong>5+ products</strong>,
-delivered scalable full-stack systems and led engineering teams while
-remaining an active contributor.
-</p>
+- Designed and implemented micro-frontend architecture across **5 products**.
+- Reduced JavaScript bundle size by **67%** and improved application performance by **40%**.
+- Improved Lighthouse performance metrics by up to **70%** on cryptocurrency exchange platforms.
+- Developed **40 reusable libraries** supporting large-scale frontend applications.
+- Architected multi-tenant SaaS systems with database isolation, dynamic provisioning and distributed caching.
+- Delivered backend services supporting sub-second API response times.
+- Led a team of **10 engineers**, balancing technical leadership with hands-on development.
 
 ---
 
 ### 🏗️ Architecture & Engineering Practices
 
-- **Frontend:** Angular, React, Next.js, RxJS, NgRx, Nx and Micro-Frontends
-- **Backend:** NestJS, Node.js, REST APIs and Microservices
-- **Architecture:** Multi-Tenant SaaS, CQRS, DDD and Event-Driven Systems
-- **Design Patterns:** Factory, Facade, Builder and Strategy
-- **Quality:** Performance Profiling, Unit & Integration Testing and Code Review
-- **Infrastructure:** Docker, CI/CD, PostgreSQL, Redis and RabbitMQ
-- **Engineering Automation:** AI-Assisted Development and Agentic Coding
+**Software Architecture**
+
+- Domain-Driven Design (DDD)
+- Command Query Responsibility Segregation (CQRS)
+- Event-Driven Architecture
+- Microservices & Distributed Systems
+- Multi-Tenant SaaS Architecture
+- Micro-Frontends & Monorepos
+
+**Design Patterns**
+
+- Factory & Abstract Factory
+- Builder
+- Facade
+- Strategy
+
+**Engineering Practices**
+
+- Modular and maintainable application architecture
+- API design and service integration
+- Unit and integration testing
+- Performance profiling and optimization
+- Continuous integration and delivery
+- Technical documentation and code reviews
+- AI-assisted development and agentic coding
 
 ---
 
 ### ✍️ Engineering Articles
 
-I write practical articles about frontend engineering, backend development
-and software architecture, focusing on challenges that appear in
-real-world production systems.
+I write about software engineering, frontend architecture, backend systems
+and design patterns, focusing on practical solutions to challenges in
+production applications.
 
 **Topics include:**
 
-`Angular` `TypeScript` `Signals` `RxJS` `Dependency Injection`
-`Performance` `NestJS` `CQRS` `Design Patterns` `Software Architecture`
+`Angular` `TypeScript` `Signals` `RxJS`
+`Dependency Injection` `NestJS` `CQRS`
+`Design Patterns` `Performance Engineering`
+`Software Architecture`
 
 <p align="center">
   <a href="https://medium.com/@satvatiyasin">
@@ -138,16 +185,27 @@ real-world production systems.
 
 ---
 
+### 🎓 Education & Certification
+
+- **M.Sc. Cybersecurity** — Sadjad University · 2026–Present
+- **B.Sc. Computer Engineering** — Sadjad University · 2019–2025
+- **Certified Senior Angular Developer** — Certificates.dev
+
+---
+
 ### 🤝 Let's Connect
 
-Open to remote opportunities involving **Angular, React, Frontend Architecture,
-Technical Leadership, Full-Stack Engineering and SaaS Architecture**.
+Open to remote opportunities in **Senior Software Engineering, Frontend
+Engineering, Full-Stack Development, Technical Leadership and Software Architecture**.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yasin-satvati">
-    <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:satvatiyasin@gmail.com">
-    <img src="https://img.shields.io/badge/Contact_Me-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://medium.com/@satvatiyasin">
+    <img src="https://img.shields.io/badge/Medium-Follow-000000?style=for-the-badge&logo=medium&logoColor=white" />
   </a>
 </p>
